@@ -1,0 +1,10 @@
+01:27:19 **** Build of configuration Debug for project Pin_in_out ****
+make -j4 all 
+arm-none-eabi-size  Pin_in_out.elf 
+   text	   data	    bss	    dec	    hex	filename
+    836	      0	   1568	   2404	    964	Pin_in_out.elf
+Finished building: default.size.stdout
+ 
+
+01:27:19 Build Finished. 0 errors, 0 warnings. (took 301ms)
+

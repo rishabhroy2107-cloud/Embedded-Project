@@ -1,0 +1,10 @@
+01:27:17 **** Incremental Build of configuration Debug for project Accessing_stack ****
+make -j4 all 
+arm-none-eabi-size  Accessing_stack.elf 
+   text	   data	    bss	    dec	    hex	filename
+   5024	     92	   1900	   7016	   1b68	Accessing_stack.elf
+Finished building: default.size.stdout
+ 
+
+01:27:17 Build Finished. 0 errors, 0 warnings. (took 291ms)
+

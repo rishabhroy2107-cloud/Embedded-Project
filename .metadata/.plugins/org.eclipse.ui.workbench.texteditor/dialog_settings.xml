@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="java.lang.Class">
+		<item key="replaceBarOpen" value="false"/>
+		<list key="findhistory">
+			<item value="SYSTICK"/>
+			<item value="i2c1"/>
+			<item value="__SOFT_FP__"/>
+			<item value="write"/>
+		</list>
+	</section>
+</section>
