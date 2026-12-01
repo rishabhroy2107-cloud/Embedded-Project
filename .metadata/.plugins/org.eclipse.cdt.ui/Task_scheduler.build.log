@@ -1,24 +1,10 @@
-16:54:19 **** Build of configuration Debug for project Task_scheduler ****
+00:07:29 **** Incremental Build of configuration Debug for project Task_scheduler ****
 make -j4 all 
-arm-none-eabi-gcc -mcpu=cortex-m4 -g3 -DDEBUG -c -x assembler-with-cpp -MMD -MP -MF"Startup/startup_stm32f446retx.d" -MT"Startup/startup_stm32f446retx.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Startup/startup_stm32f446retx.o" "../Startup/startup_stm32f446retx.s"
-arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F4 -DSTM32F446RETx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
-arm-none-eabi-gcc "../Src/syscalls.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F4 -DSTM32F446RETx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/syscalls.d" -MT"Src/syscalls.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/syscalls.o"
-arm-none-eabi-gcc "../Src/sysmem.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DSTM32 -DSTM32F4 -DSTM32F446RETx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/sysmem.d" -MT"Src/sysmem.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/sysmem.o"
-../Src/main.c: In function 'save_psp_value':
-../Src/main.c:104:1: warning: control reaches end of non-void function [-Wreturn-type]
-  104 | }
-      | ^
-arm-none-eabi-gcc -o "Task_scheduler.elf" @"objects.list"   -mcpu=cortex-m4 -T"C:\Users\Dell\Desktop\Embedded-C\My Workspace\Target\Task_scheduler\STM32F446RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Task_scheduler.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
-Finished building target: Task_scheduler.elf
- 
 arm-none-eabi-size  Task_scheduler.elf 
-arm-none-eabi-objdump -h -S Task_scheduler.elf  > "Task_scheduler.list"
    text	   data	    bss	    dec	    hex	filename
-   5908	    108	   1924	   7940	   1f04	Task_scheduler.elf
+   4940	     96	   1984	   7020	   1b6c	Task_scheduler.elf
 Finished building: default.size.stdout
  
-Finished building: Task_scheduler.list
- 
 
-16:54:22 Build Finished. 0 errors, 1 warnings. (took 3s.25ms)
+00:07:29 Build Finished. 0 errors, 0 warnings. (took 219ms)
 

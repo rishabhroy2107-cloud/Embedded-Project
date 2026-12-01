@@ -2,7 +2,7 @@ LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/arch
 LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/name=Local
 LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/os=win32
 activeLaunchTarget=null\:---
-configDescList=org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:Accessing_stack,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:Assem_check,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:Interrupt_set_code,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:Keypad_interface,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:Pin_in_out,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:Using_printf Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:led_on,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:priority_configuration
+configDescList=org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:Accessing_stack,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:Assem_check,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:Interrupt_set_code,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:Keypad_interface,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:Pin_in_out,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:Using_printf Debug,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:led_on,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:priority_configuration,org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:Task_scheduler
 eclipse.preferences.version=1
 org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:Accessing_stack/activeLaunchMode=run
 org.eclipse.cdt.dsf.gdb.gdbRemotedescriptorType\:Accessing_stack/activeLaunchTarget=null\:---

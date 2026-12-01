@@ -4,14 +4,14 @@
  *  Created on: 28-Dec-2019
  *      Author: nieki
  */
-
+#include<stdint.h>
 #ifndef LED_H_
 #define LED_H_
 
-#define LED_GREEN  12
-#define LED_ORANGE 13
-#define LED_RED    14
-#define LED_BLUE   15
+#define LED_GREEN  8
+#define LED_WHITE1 9
+#define LED_RED    10
+#define LED_WHITE2   11
 
 #define DELAY_COUNT_1MS 		 1250U
 #define DELAY_COUNT_1S  		(1000U * DELAY_COUNT_1MS)

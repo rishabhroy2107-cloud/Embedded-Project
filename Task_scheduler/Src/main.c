@@ -7,13 +7,14 @@
   ******************************************************************************
 */
 
-#if !defined(__SOFT_FP__) && defined(__ARM_FP)
+/*#if !defined(__SOFT_FP__) && defined(__ARM_FP)
   #warning "FPU is not initialized, but the project is compiling for an FPU. Please initialize the FPU before use."
-#endif
+#endif*/
 
 #include<stdio.h>
 #include"main.h"
 #include "led.h"
+#include<stdint.h>
 
 /* task handler function prototypes */
 void task1_handler(void); //This is task1
@@ -82,9 +83,9 @@ void task1_handler(void)
 	while(1)
 	{
 		led_on(LED_GREEN);
-		delay(DELAY_COUNT_1S);
+		task_delay(4000);
 		led_off(LED_GREEN);
-		delay(DELAY_COUNT_1S);
+		task_delay(4000);
 	}
 
 }
@@ -93,10 +94,10 @@ void task2_handler(void)
 {
 	while(1)
 	{
-		led_on(LED_ORANGE);
-		delay(DELAY_COUNT_500MS);
-		led_off(LED_ORANGE);
-		delay(DELAY_COUNT_500MS);
+		led_on(LED_WHITE1);
+		task_delay(2000);
+		led_off(LED_WHITE1);
+		task_delay(2000);
 	}
 
 }
@@ -105,10 +106,10 @@ void task3_handler(void)
 {
 	while(1)
 	{
-		led_on(LED_BLUE);
-		delay(DELAY_COUNT_250MS);
-		led_off(LED_BLUE);
-		delay(DELAY_COUNT_250MS);
+		led_on(LED_WHITE2);
+		task_delay(1000);
+		led_off(LED_WHITE2);
+		task_delay(1000);
 	}
 
 }
@@ -119,9 +120,9 @@ void task4_handler(void)
 	while(1)
 	{
 		led_on(LED_RED);
-		delay(DELAY_COUNT_125MS);
+		task_delay(250);
 		led_off(LED_RED);
-		delay(DELAY_COUNT_125MS);
+		task_delay(250);
 	}
 
 
