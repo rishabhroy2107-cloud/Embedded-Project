@@ -81,7 +81,7 @@ typedef struct{
 typedef struct{
 	__vo uint32_t CR;			/*  */
 	__vo uint32_t PLLCFGR;			/* */
-	__vo uint32_t CFGR;			/**/
+	__vo uint32_t CFGR;			/* */
 	__vo uint32_t CIR;			/* */
 	__vo uint32_t AHB1RSTR;			/*  */
 	__vo uint32_t AHB2RSTR;			/*  */
@@ -216,6 +216,6 @@ typedef struct{
 #define GPIO_PIN_SET		SET
 #define GPIO_PIN_RESET		RESET
 
-
+#include "stm32f446xx_gpio_driver.h"
 
 #endif /* INC_STM32F446XX_H_ */

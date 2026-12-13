@@ -35,7 +35,7 @@
 void GPIO_PeriClockControl(GPIO_RegDef_t *pGPIOx, uint8_t EnorDi)
 {
     if(EnorDi == ENABLE){
-        if(*pGPIOx == GPIOA){
+        if(pGPIOx == GPIOA){
             GPIOA_PCLK_EN();
         }elseif(pGPIOx == GPIOB)
         {
@@ -114,6 +114,7 @@ void GPIO_Init(GPIO_Handle_t *pGPIOHandle)
         pGPIOHandle->pGPIOx->MODER |= temp;
     }else{
 
+
     }
     
     temp = 0;
@@ -179,27 +180,41 @@ void GPIO_DeInit(GPIO_RegDef_t *pGPIOx)
 
 uint8_t GPIO_ReadFromInputPin(GPIO_RegDef_t *pGPIOx, uint8_t PinNumber)
 {
-
+    uint8_t value;
+    value = (pGPIOx -> IDR >> PinNumber) & 0x00000001 ;
+    return value;
 }
 
 uint16_t GPIO_ReadFromInputPort(GPIO_RegDef_t *pGPIOx)
 {
+    uint16_t value;
+    value = uint16_t((pGPIOx -> IDR)); 
+    return value;
 
 }
 
 void GPIO_WriteToOutputPin(GPIO_RegDef_t *pGPIOx, uint8_t PinNumber, uint8_t value)
 {
+    if(value == GPIO_PIN_SET)
+    {
+        pGPIOx -> ODR |= ( 1 << PinNumber );
+    }elseif(value == GPIO_PIN_RESET)
+    {
+        pGPIOx -> ODR &= ~(1 << PinNumber);
+    }
 
 }
 
 void GPIO_WriteToOutputPort(GPIO_RegDef_t *pGPIOx, uint16_t value)
 {
+    pGPIO -> ODR = value;
 
 }
 
 
 void GPIO_ToggleOutputPin(GPIO_RegDef_t *pGPIOx, uint8_t PinNumber)
 {
+    pGPIOx -> ODR ^= 1<< PinNUmer;
 
 }
 
